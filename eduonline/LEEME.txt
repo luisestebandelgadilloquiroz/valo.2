@@ -1,0 +1,16 @@
+UDUONLINE - Página de cursos online
+
+ARCHIVOS
+- index.html: página principal.
+- css/style.css: diseño, colores, responsive y animaciones.
+- js/script.js: inscripción de demostración y acumulado.
+- img/logo-uduonline.png: logo rediseñado.
+
+CÓMO ABRIR
+1. Descomprime eduonline.zip.
+2. Copia la carpeta eduonline dentro de C:\\xampp\\htdocs\\
+3. Inicia Apache desde XAMPP.
+4. Abre http://localhost/eduonline/
+
+La página usa Bootstrap 5 desde CDN y fotografías externas, por lo que requiere conexión a internet para cargar esos recursos.
+Los nombres, precios, duración y datos de contacto son demostrativos y se pueden editar en index.html.
